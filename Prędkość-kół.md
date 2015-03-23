@@ -1,0 +1,1 @@
+Poniżej prędkości 50 ruch jest "skokowy". Jeśli jazda ma być płynna, nie można schodzić poniżej tej granicy.
